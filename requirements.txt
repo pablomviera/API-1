@@ -1,0 +1,3 @@
+Flask #librería que necesita el servidor para ejecutarse
+Gunicorn #el servidor que usan ellos para lanzar aplicaciones
+
